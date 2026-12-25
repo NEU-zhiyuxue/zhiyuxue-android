@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">志于学</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_plan">日程</string>
+    <string name="nav_mail">邮箱</string>
+    <string name="nav_me">我</string>
+</resources>
