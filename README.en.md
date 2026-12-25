@@ -52,8 +52,6 @@ These screenshots are from the installed Android client.
 - compileSdk / targetSdk 36, minSdk 26
 - Current version 2.5.26
 
-Keep `local.properties` on the local machine. See `local.properties.example`.
-
 ## Build
 
 ```bat

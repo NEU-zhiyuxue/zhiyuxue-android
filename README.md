@@ -52,8 +52,6 @@
 - compileSdk / targetSdk 36，minSdk 26
 - 当前版本 2.5.26
 
-`local.properties` 只保存本机 SDK 路径，不要提交。示例见 `local.properties.example`。
-
 ## 编译
 
 ```bat
