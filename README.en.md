@@ -1,22 +1,22 @@
 # Zhi Yu Xue Android
 
-This is the phone client for Zhi Yu Xue. The website is a separate repository: [NEU-zhiyuxue/zhiyuxue-blog](https://github.com/NEU-zhiyuxue/zhiyuxue-blog). The live site is [zhangjingliang.com](https://zhangjingliang.com).
+Android client for Zhi Yu Xue. The website is maintained at [NEU-zhiyuxue/zhiyuxue-blog](https://github.com/NEU-zhiyuxue/zhiyuxue-blog). Live site: <https://zhangjingliang.com>
 
-The bottom tabs are Home, Schedule, Mail, and Me. Public notes are readable without an account. Mail, stats, and focus history need a login. The course timetable is read after signing in through the campus WebVPN inside the app.
+[中文](./README.md)
 
-English | [中文](./README.md)
+The bottom tabs are Home, Schedule, Mail, and Me. Public notes can be read without an account. Mail, statistics, and focus history require login. The timetable is loaded after signing in through the campus WebVPN inside the app.
 
-## Environment
+## Requirements
 
-I built this on Windows 10 with Android Studio. Command-line builds use the Gradle Wrapper in the repo.
-
+- Windows
+- Android Studio, or the Gradle Wrapper in this repository
 - Microsoft OpenJDK 21
 - Android Gradle Plugin 8.7.3, Gradle 8.9
-- Kotlin 2.0.21 and Compose
+- Kotlin 2.0.21 and Jetpack Compose
 - compileSdk / targetSdk 36, minSdk 26
 - Current version 2.5.26
 
-Keep `local.properties` on your own machine. See `local.properties.example`.
+Keep `local.properties` on the local machine. See `local.properties.example`.
 
 ## Build
 
@@ -25,7 +25,21 @@ set JAVA_HOME=C:\Program Files\Microsoft\jdk-21.0.12.101-hotspot
 gradlew.bat :app:assembleServerDebug
 ```
 
-The server flavor talks to `https://zhangjingliang.com`. Use `localDebug` when the backend is on the emulator host at `http://10.0.2.2:8090`.
+The `serverDebug` build talks to `https://zhangjingliang.com`. Use `localDebug` for a local backend; the emulator address is `http://10.0.2.2:8090`.
+
+The debug APK is written to:
+
+```text
+app/build/outputs/apk/server/debug/app-server-debug.apk
+```
+
+## Permissions
+
+- Network: access the site API
+- Notifications, exact alarms, foreground service, and wake lock: focus timer and todo reminders
+- Overlay: show the countdown above other apps in landscape, after the user grants the permission
+
+The timer service and reminder receiver are not exported. Login tokens and campus cookies stay on the device. System backup is disabled.
 
 ## License
 
