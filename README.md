@@ -6,6 +6,30 @@
 
 底部导航为首页、日程、邮箱和我。未登录可以阅读公开文章；邮箱、统计和专注记录需要登录。课表通过应用内的学校 WebVPN 登录后读取。
 
+## 界面
+
+以下截图来自已安装的 Android 客户端。
+
+### 首页
+
+![首页](./docs/images/home.png)
+
+### 知识库
+
+![知识库目录](./docs/images/knowledge-base.png)
+
+### 文档
+
+![文档阅读](./docs/images/document.png)
+
+### 搜索
+
+![搜索](./docs/images/search.png)
+
+### 写邮件
+
+![写邮件](./docs/images/mail-compose.png)
+
 ## 环境
 
 - Windows

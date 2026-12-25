@@ -6,6 +6,30 @@ Android client for Zhi Yu Xue. The website is maintained at [NEU-zhiyuxue/zhiyux
 
 The bottom tabs are Home, Schedule, Mail, and Me. Public notes can be read without an account. Mail, statistics, and focus history require login. The timetable is loaded after signing in through the campus WebVPN inside the app.
 
+## Screenshots
+
+These screenshots are from the installed Android client.
+
+### Home
+
+![Home](./docs/images/home.png)
+
+### Knowledge base
+
+![Knowledge base](./docs/images/knowledge-base.png)
+
+### Document
+
+![Document](./docs/images/document.png)
+
+### Search
+
+![Search](./docs/images/search.png)
+
+### Compose mail
+
+![Compose mail](./docs/images/mail-compose.png)
+
 ## Requirements
 
 - Windows
