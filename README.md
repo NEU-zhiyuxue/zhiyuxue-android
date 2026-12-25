@@ -26,6 +26,18 @@
 
 ![搜索](./docs/images/search.png)
 
+### 待办
+
+![待办](./docs/images/todos.png)
+
+### 课表
+
+![课表](./docs/images/timetable.png)
+
+### 收件箱
+
+![收件箱](./docs/images/mail.png)
+
 ### 写邮件
 
 ![写邮件](./docs/images/mail-compose.png)

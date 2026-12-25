@@ -26,6 +26,18 @@ These screenshots are from the installed Android client.
 
 ![Search](./docs/images/search.png)
 
+### Todos
+
+![Todos](./docs/images/todos.png)
+
+### Timetable
+
+![Timetable](./docs/images/timetable.png)
+
+### Inbox
+
+![Inbox](./docs/images/mail.png)
+
 ### Compose mail
 
 ![Compose mail](./docs/images/mail-compose.png)
