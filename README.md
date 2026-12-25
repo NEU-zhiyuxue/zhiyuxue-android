@@ -34,6 +34,14 @@
 
 ![课表](./docs/images/timetable.png)
 
+### 计时
+
+![计时](./docs/images/timer.png)
+
+### 专注统计
+
+![专注统计](./docs/images/focus-stats.png)
+
 ### 收件箱
 
 ![收件箱](./docs/images/mail.png)

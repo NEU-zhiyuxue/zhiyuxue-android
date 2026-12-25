@@ -34,6 +34,14 @@ These screenshots are from the installed Android client.
 
 ![Timetable](./docs/images/timetable.png)
 
+### Timer
+
+![Timer](./docs/images/timer.png)
+
+### Focus stats
+
+![Focus stats](./docs/images/focus-stats.png)
+
 ### Inbox
 
 ![Inbox](./docs/images/mail.png)
